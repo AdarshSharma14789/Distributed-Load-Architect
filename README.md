@@ -38,11 +38,6 @@ Assigns requests to the server with the least number of active connections. This
 
 ---
 
-### Hash-Based Algorithm
-Distributes requests based on a hash value calculated from client or request data (e.g., IP address). This ensures consistent allocation for the same client.
-
----
-
 ## Features
 - Customizable number of servers and weights for weighted algorithms.
 - Interactive simulation for students and developers to experiment with requests.
