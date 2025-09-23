@@ -11,7 +11,6 @@ This project visualizes four common load balancing algorithms:
 1. **Round Robin Algorithm**
 2. **Weighted Round Robin Algorithm**
 3. **Least Connections Algorithm**
-4. **Hash-Based Algorithm**
 
 ---
 
